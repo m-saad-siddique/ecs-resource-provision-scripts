@@ -1,0 +1,7 @@
+# Auto-generated resource tracking file
+.resources.sh
+
+# Temporary files
+*.tmp
+*.log
+
